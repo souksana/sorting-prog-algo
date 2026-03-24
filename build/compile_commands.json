@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/build",
+  "command": "C:\\Winlibs\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\helloImac.dir\\helloImac.cpp.obj -c C:\\Users\\souks\\Documents\\IMAC1\\prog-algo\\s2\\sorting-prog-algo\\helloImac.cpp",
+  "file": "C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/helloImac.cpp",
+  "output": "C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/build/CMakeFiles/helloImac.dir/helloImac.cpp.obj"
+}
+]
