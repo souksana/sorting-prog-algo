@@ -139,10 +139,10 @@
 				},
 				{
 					"name" : "HELPSTRING",
-					"value" : "No help, variable specified on the command line."
+					"value" : "CXX compiler"
 				}
 			],
-			"type" : "FILEPATH",
+			"type" : "STRING",
 			"value" : "C:/Winlibs/bin/g++.exe"
 		},
 		{
@@ -283,10 +283,10 @@
 				},
 				{
 					"name" : "HELPSTRING",
-					"value" : "No help, variable specified on the command line."
+					"value" : "C compiler"
 				}
 			],
-			"type" : "FILEPATH",
+			"type" : "STRING",
 			"value" : "C:/Winlibs/bin/gcc.exe"
 		},
 		{
@@ -659,7 +659,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "C:/Program Files (x86)/IMAC_project"
+			"value" : "C:/Program Files (x86)/TD3_Tri"
 		},
 		{
 			"name" : "CMAKE_LINKER",
@@ -903,7 +903,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "IMAC_project"
+			"value" : "TD3_Tri"
 		},
 		{
 			"name" : "CMAKE_PROJECT_SPDX_LICENSE",
@@ -1310,7 +1310,7 @@
 			"value" : "FALSE"
 		},
 		{
-			"name" : "IMAC_project_BINARY_DIR",
+			"name" : "TD3_Tri_BINARY_DIR",
 			"properties" : 
 			[
 				{
@@ -1322,7 +1322,7 @@
 			"value" : "C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/build"
 		},
 		{
-			"name" : "IMAC_project_IS_TOP_LEVEL",
+			"name" : "TD3_Tri_IS_TOP_LEVEL",
 			"properties" : 
 			[
 				{
@@ -1334,7 +1334,7 @@
 			"value" : "ON"
 		},
 		{
-			"name" : "IMAC_project_SOURCE_DIR",
+			"name" : "TD3_Tri_SOURCE_DIR",
 			"properties" : 
 			[
 				{

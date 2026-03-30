@@ -23,8 +23,8 @@ CMAKE_AR:FILEPATH=C:/Winlibs/bin/ar.exe
 //No help, variable specified on the command line.
 CMAKE_BUILD_TYPE:STRING=Debug
 
-//No help, variable specified on the command line.
-CMAKE_CXX_COMPILER:FILEPATH=C:/Winlibs/bin/g++.exe
+//CXX compiler
+CMAKE_CXX_COMPILER:STRING=C:/Winlibs/bin/g++.exe
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -52,8 +52,8 @@ CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
 //Libraries linked by default with all C++ applications.
 CMAKE_CXX_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
 
-//No help, variable specified on the command line.
-CMAKE_C_COMPILER:FILEPATH=C:/Winlibs/bin/gcc.exe
+//C compiler
+CMAKE_C_COMPILER:STRING=C:/Winlibs/bin/gcc.exe
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -112,7 +112,7 @@ CMAKE_FIND_PACKAGE_REDIRECTS_DIR:STATIC=C:/Users/souks/Documents/IMAC1/prog-algo
 CMAKE_GNUtoMS:BOOL=OFF
 
 //Install path prefix, prepended onto install directories.
-CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/IMAC_project
+CMAKE_INSTALL_PREFIX:PATH=C:/Program Files (x86)/TD3_Tri
 
 //Path to a program.
 CMAKE_LINKER:FILEPATH=C:/Winlibs/bin/ld.exe
@@ -159,7 +159,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=IMAC_project
+CMAKE_PROJECT_NAME:STATIC=TD3_Tri
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -248,13 +248,13 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
 //Value Computed by CMake
-IMAC_project_BINARY_DIR:STATIC=C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/build
+TD3_Tri_BINARY_DIR:STATIC=C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo/build
 
 //Value Computed by CMake
-IMAC_project_IS_TOP_LEVEL:STATIC=ON
+TD3_Tri_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-IMAC_project_SOURCE_DIR:STATIC=C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo
+TD3_Tri_SOURCE_DIR:STATIC=C:/Users/souks/Documents/IMAC1/prog-algo/s2/sorting-prog-algo
 
 
 ########################

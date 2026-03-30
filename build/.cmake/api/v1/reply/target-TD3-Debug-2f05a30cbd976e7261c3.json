@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "helloImac.exe"
+			"path" : "TD3.exe"
 		},
 		{
-			"path" : "helloImac.pdb"
+			"path" : "TD3.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -27,7 +27,7 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 11,
+				"line" : 7,
 				"parent" : 0
 			}
 		]
@@ -61,7 +61,7 @@
 			]
 		}
 	],
-	"id" : "helloImac::@6890427a1f51a3e7e1df",
+	"id" : "TD3::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -77,8 +77,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "helloImac",
-	"nameOnDisk" : "helloImac.exe",
+	"name" : "TD3",
+	"nameOnDisk" : "TD3.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -99,7 +99,7 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "helloImac.cpp",
+			"path" : "src/main.cpp",
 			"sourceGroupIndex" : 0
 		}
 	],
